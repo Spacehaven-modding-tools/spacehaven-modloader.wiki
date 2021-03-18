@@ -8,7 +8,7 @@ Mod/
 ```
 
 ## info.xml
-This file contains the metadata for your mod. For more detail, [see here](info-xml).  
+This file contains the metadata for your mod. For more detail, [see here](../Mod-Metadata-info.xml).  
 It is where you will define the author, display name, description, etc.
 
 ## library/
