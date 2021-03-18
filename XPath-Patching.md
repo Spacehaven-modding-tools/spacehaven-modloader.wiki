@@ -7,7 +7,7 @@ If you want to include a patch file but have the modloader skip it, add a `<NoLo
 
 # Specifics
 All patches go in the `patches/` folder.  
-Patches can be applied to any of the files supported by [clobber-patching](../merge-by-id). The modloader will load any files starting with the name of a valid file to edit, so for example: `haven_MyFancyPatch.xml` will edit the `haven` file.
+Patches can be applied to any of the files supported by [merge-by-id](merge-by-id). The modloader will load any files starting with the name of a valid file to edit, so for example: `haven_MyFancyPatch.xml` will edit the `haven` file.
 
 # Operations
 As a reminder, the PatchOperation prefix is dropped in this implementation. The following operations are supported:
