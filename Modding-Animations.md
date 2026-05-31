@@ -1,4 +1,4 @@
-`library/animations.xml` references textures defined in `library/textyres.xml`
+`library/animations.xml` references textures defined in `library/textures.xml`
 
 ## Tag Reference
 
