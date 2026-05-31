@@ -14,9 +14,9 @@ The parent tag
 
 #### attributes
 
-* f
+* f — frames
 * id
-* ks
+* ks — key frames
 * n
 
 #### child elements
@@ -44,13 +44,13 @@ The parent tag
 
 #### attributes
 
-* f
-* x
-* y
-* sx
-* sy
-* r
-* col
+* f — frame
+* x — x position
+* y — y position
+* sx — scale x
+* sy — scale y
+* r — rotation
+* col — color mask
 
 ### \<items>
 
@@ -62,11 +62,13 @@ The parent tag
 
 #### attributes
 
-* vf
-* bi
-* x
-* y
-* sx
-* sy
-* r
+* vf — visible frames
+string of a frame visibility map in the form of `<frame-number>:<visibility>[,<frame-number:visibility>...]`
+where visibility is 0 is not visible and 1 is visible. Omitted frame numbers take the last defined frame visibility.
+* bi — bone id
+* x — shift in x position
+* y — shift in y position
+* sx — scaled x
+* sy — scale y
+* r — rotation e.g 90
 * filename
